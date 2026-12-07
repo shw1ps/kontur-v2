@@ -1,0 +1,27 @@
+КОНТУР / ИСТОЧНИКИ ИЗОБРАЖЕНИЙ
+
+process.webp
+«Soldering-PCB-square», Tlapicka, Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:Soldering-PCB-square.jpg
+Лицензия адаптации: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+Изменения: кадрирование, коррекция цвета, преобразование в WebP.
+
+workbench.webp
+«Soldering job», Landerson0817, Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:Soldering_job.jpg
+Лицензия адаптации: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Изменения: кадрирование левой части, коррекция цвета, преобразование в WebP.
+
+macro.webp
+«Chips computer mainboard», Paolo Neo, Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:Chips_computer_mainboard.jpg
+Общественное достояние. Изменения: кадрирование, коррекция цвета, преобразование в WebP.
+
+Остальные файлы WebP: оригинальные трёхмерные модели и рендеры для проекта.
+Разбор iPhone 15 Pro представляет реконструкцию. Мелкие элементы и маркировки упрощены.
+Технические референсы для геометрии:
+https://www.apple.com/iphone-15-pro/specs/
+https://support.apple.com/en-us/111829
+https://www.ifixit.com/Guide/iPhone+15+Pro+Battery+Replacement/166394
+https://www.ifixit.com/Guide/iPhone+15+Pro+Rear+Cameras+Replacement/166366
+Фотографии и текст из руководств по ремонту в проект не включены.
